@@ -18,6 +18,8 @@ namespace Praktikum4
             InitializeComponent();
         }
 
+        SqlConnection conn;
+
         private void label1_Click(object sender, EventArgs e)
         {
 
