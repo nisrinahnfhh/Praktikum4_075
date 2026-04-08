@@ -38,6 +38,7 @@ namespace Praktikum4
         {
             try
             {
+                Koneksi();
 
             }
             catch (Exception ex)
