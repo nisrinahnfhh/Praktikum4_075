@@ -19,6 +19,7 @@ namespace Praktikum4
         }
 
         SqlConnection conn;
+        SqlCommand cmd;
 
         private void label1_Click(object sender, EventArgs e)
         {
