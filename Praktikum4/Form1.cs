@@ -63,12 +63,30 @@ namespace Praktikum4
                 int jumlah = (int)cmd.ExecuteScalar();
                 txtHasil.Text = jumlah.ToString();
 
+                conn.Close();
+
             }
             catch (Exception ex)
             {
                 MessageBox.Show(ex.Message);
             }
 
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnHitungMK_Click(object sender, EventArgs e)
+        {
+            try { 
+            
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
         }
     }
 }
