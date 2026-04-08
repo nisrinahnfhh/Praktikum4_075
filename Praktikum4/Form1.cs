@@ -56,6 +56,9 @@ namespace Praktikum4
         {
             try {
                 Koneksi();
+                conn.Open();
+
+                string query = "SELECT COUNT(*) FROM Mahasiswa";
 
             }
             catch (Exception ex)
