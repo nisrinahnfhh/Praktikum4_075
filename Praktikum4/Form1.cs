@@ -43,6 +43,8 @@ namespace Praktikum4
 
                 MessageBox.Show("Koneksi Berhasil");
 
+                conn.Close();
+
 
             }
             catch (Exception ex)
