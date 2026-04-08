@@ -21,6 +21,14 @@ namespace Praktikum4
         SqlConnection conn;
         SqlCommand cmd;
 
+
+        private void Koneksi()
+        {
+            conn = new SqlConnection(
+                "Data Source=LAPTOP-1SH0I1SH\\NANA;Initial Catalog=DBAkademikADO;Integrated Security=True"
+            );
+        }
+
         private void label1_Click(object sender, EventArgs e)
         {
 
