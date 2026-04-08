@@ -39,6 +39,7 @@ namespace Praktikum4
             try
             {
                 Koneksi();
+                conn.Open();
 
             }
             catch (Exception ex)
