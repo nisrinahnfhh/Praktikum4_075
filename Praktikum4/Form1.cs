@@ -80,7 +80,8 @@ namespace Praktikum4
 
         private void btnHitungMK_Click(object sender, EventArgs e)
         {
-            try { 
+            try {
+                Koneksi();
             
             }
             catch (Exception ex)
