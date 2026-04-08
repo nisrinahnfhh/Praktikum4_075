@@ -59,6 +59,7 @@ namespace Praktikum4
                 conn.Open();
 
                 string query = "SELECT COUNT(*) FROM Mahasiswa";
+                cmd = new SqlCommand(query, conn);
 
             }
             catch (Exception ex)
