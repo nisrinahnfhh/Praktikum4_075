@@ -41,6 +41,9 @@ namespace Praktikum4
                 Koneksi();
                 conn.Open();
 
+                MessageBox.Show("Koneksi Berhasil");
+
+
             }
             catch (Exception ex)
             {
