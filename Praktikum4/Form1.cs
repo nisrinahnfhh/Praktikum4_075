@@ -52,5 +52,17 @@ namespace Praktikum4
                 MessageBox.Show(ex.Message);
             }
         }
+        private void btnHitungMhs_Click(object sender, EventArgs e)
+        {
+            try {
+                Koneksi();
+
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
+
+        }
     }
 }
